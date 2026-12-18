@@ -321,3 +321,9 @@ make sure you are in base folder
 ```python
 python -m pytest lunar_tools/tests/
 ```
+
+## Pixel Router images
+
+Set PIXELROUTER_API_KEY in the environment. Use `from lunar_tools import PixelRouterImageGenerator` and `image = PixelRouterImageGenerator().generate("A lake at dawn", aspect_ratio="16:9")`. Pass a model ID to the constructor to pin a model. A prompt generates one image, so keep the call outside a frame loop.
+
+A sandbox key returns saved samples. Live keys also require `PIXELROUTER_MAX_USD`, a positive per-image spending limit in USD. Live prompts go to Pixel Router and its selected provider. Check your activity before retrying an interrupted request.
