@@ -29,6 +29,7 @@ _LAZY_EXPORTS = {
     "GlifAPI": ".image_gen",
     "SDXL_LCM": ".image_gen",
     "SDXL_TURBO": ".image_gen",
+    "PixelRouterImageGenerator": ".pixelrouter",
     "FluxImageGenerator": ".image_gen",
     "OpenAIWrapper": ".llm",
     "Gemini": ".llm",
@@ -63,6 +64,7 @@ _LAZY_EXPORTS = {
 __all__ = tuple(_LAZY_EXPORTS)
 
 if TYPE_CHECKING:
+    from .pixelrouter import PixelRouterImageGenerator
     from .audio import (
         AudioRecorder,
         RealTimeTranscribe,
